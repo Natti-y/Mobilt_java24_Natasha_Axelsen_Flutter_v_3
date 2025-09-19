@@ -1,0 +1,21 @@
+name: flutter_v3_assignment
+description: Flutter v3 crossplatform assignment
+publish_to: "none"
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.0.0
+
+# assets
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
